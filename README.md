@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kagitala-saikumar-904a34300/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://drive.google.com/file/d/1mytVO5AJRs29JF7gCSZYBjzhBPptCJBu/view"><img src="https://img.shields.io/badge/Resume-View-5b5bf0?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
   <a href="mailto:ksaikumar2486@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/Saikumar-AIML"><img src="https://img.shields.io/badge/GitHub-Saikumar--AIML-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
