@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Saikumar Kagitala 👋</h1>
 
 <p align="center">
-  <b>AI/ML Graduate · Web Developer · Salesforce Developer Intern</b><br/>
+  <b>AI/ML Graduate · Web Developer · Python Full Stact Developer With GenAi</b><br/>
   Building practical AI applications and clean, responsive websites.
 </p>
 
