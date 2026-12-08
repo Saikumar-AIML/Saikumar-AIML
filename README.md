@@ -20,7 +20,10 @@
 
 ## 👨‍💻 About Me
 
-I'm a B.Tech graduate in **Artificial Intelligence & Machine Learning** based in **Hyderabad, India**. I learn by building real projects: from a deep-learning blood cell classifier to websites for local businesses.
+B.Tech graduate in Artificial Intelligence and Machine Learning with hands-on experience in software development,
+AI/ML and web development. Built an AI-based blood cell classification system using transfer learning and a
+responsive restaurant website. Strong problem-solving, analytical and programming skills, with a willingness to
+learn new technologies. Seeking an entry-level role to apply my technical knowledge and grow professionally.
 
 - 🎓 B.Tech in AI & ML, Kallam Haranadha Reddy Institute of Technology (2022 – 2026)
 - 📚 Currently completing the **Python Full Stack with Gen AI** program at NxtWave
