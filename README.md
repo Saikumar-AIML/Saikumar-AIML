@@ -1,15 +1,16 @@
-<h1 align="center">Hi, I'm Saikumar Kagitala 👋</h1>
+<h1 align="center">Saikumar Kagitala</h1>
 
 <p align="center">
-  <b>AI/ML Graduate · Web Developer · Python Full Stact Developer With GenAi</b><br/>
-  Building practical AI applications and clean, responsive websites.
+  <b>AI/ML Graduate · Web Developer · Python Full Stack Developer with Gen AI</b><br/>
+  Building practical AI applications and clean, responsive websites.<br/>
+  📍 Kokapet, Hyderabad, Telangana, India
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kagitala-saikumar-904a34300/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://drive.google.com/file/d/1mytVO5AJRs29JF7gCSZYBjzhBPptCJBu/view"><img src="https://img.shields.io/badge/Resume-View-5b5bf0?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
-  <a href="mailto:ksaikumar2486@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/Saikumar-AIML"><img src="https://img.shields.io/badge/GitHub-Saikumar--AIML-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-Visit-5b5bf0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://drive.google.com/file/d/1mytVO5AJRs29JF7gCSZYBjzhBPptCJBu/view"><img src="https://img.shields.io/badge/Resume-View-0891B2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
+  <a href="mailto:ksaikumar2486@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <p align="center">
@@ -18,17 +19,17 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About
 
 B.Tech graduate in Artificial Intelligence and Machine Learning with hands-on experience in software development,
 AI/ML and web development. Built an AI-based blood cell classification system using transfer learning and a
-responsive restaurant website. Strong problem-solving, analytical and programming skills, with a willingness to
-learn new technologies. Seeking an entry-level role to apply my technical knowledge and grow professionally.
+responsive restaurant website. Strong problem-solving, analytical and programming skills, with a drive to
+learn new technologies. Seeking an entry-level role to apply technical knowledge and grow professionally.
 
 - 🎓 B.Tech in AI & ML, Kallam Haranadha Reddy Institute of Technology (2022 – 2026)
-- 📚 Currently completing the **Python Full Stack with Gen AI** program at NxtWave
-- 🤖 Interested in machine learning, generative AI and full-stack web development
-- 🌱 Currently strengthening my skills in **JavaScript** and **SQL**
+- 📚 Completing the **Python Full Stack with Gen AI** program at NxtWave
+- 🤖 Focused on machine learning, generative AI and full-stack web development
+- 🌱 Strengthening skills in **JavaScript** and **SQL**
 - 💼 **Open to entry-level roles** in AI/ML, software development and technical support
 
 ---
@@ -65,22 +66,11 @@ learn new technologies. Seeking an entry-level role to apply my technical knowle
 
 ## 🚀 Featured Projects
 
-### 🔬 HematoVision: White Blood Cell Classification
-An AI web application that classifies white blood cells into four types (**eosinophil, lymphocyte, monocyte, neutrophil**) using **MobileNetV2 transfer learning**. It automates a manual identification process and supports faster blood cell analysis.
-
-- Built with **Python, Flask, Keras and OpenCV** for image preprocessing
-- Later re-implemented in **Java / Spring Boot** using DL4J and JavaCV
-- Developed during an APSCHE SmartInternz internship
-
-`Python` `Flask` `Keras` `OpenCV` `MobileNetV2` `CNN` `Spring Boot`
-
-### 🍽️ Aarogya Restaurant Website
-A responsive single-page website for a local multi-cuisine restaurant in Kokapet, Hyderabad, with hero, about, menu, gallery and visit-details sections, built from real business listing data.
-
-`HTML` `CSS`
-
-### 🏪 More Local Business Work
-Digital tools for local businesses, including print-ready promotional banners built with HTML/CSS and sales record digitization.
+| Project | Description | Tech |
+|---------|-------------|------|
+| 🔬 **HematoVision** | AI web app that classifies white blood cells (eosinophil, lymphocyte, monocyte, neutrophil) using MobileNetV2 transfer learning. Later re-implemented in Java / Spring Boot with DL4J and JavaCV. Developed during the APSCHE SmartInternz internship. | `Python` `Flask` `Keras` `OpenCV` `Spring Boot` |
+| 🍽️ **Aarogya Restaurant Website** | Responsive single-page website for a multi-cuisine restaurant in Kokapet, Hyderabad, with hero, about, menu, gallery and visit-details sections. | `HTML` `CSS` |
+| 🏪 **Local Business Tools** | Print-ready promotional banners built with HTML/CSS and sales record digitization for local businesses. | `HTML` `CSS` |
 
 ---
 
@@ -115,9 +105,11 @@ Digital tools for local businesses, including print-ready promotional banners bu
 
 ## 🤝 Let's Connect
 
-I'm actively looking for **fresher roles in AI/ML, software engineering and technical support**. Feel free to reach out.
+Actively looking for **fresher roles in AI/ML, software engineering and technical support**.
 
+📍 Kokapet, Hyderabad, India
 📧 [ksaikumar2486@gmail.com](mailto:ksaikumar2486@gmail.com)
 🔗 [LinkedIn](https://www.linkedin.com/in/kagitala-saikumar-904a34300/)
+🌐 [Portfolio](YOUR_PORTFOLIO_LINK)
 
-<p align="center"><i>⭐ If you like my work, consider giving a star to my repositories!</i></p>
+<p align="center"><i>⭐ Star the repositories if the work looks useful!</i></p>
