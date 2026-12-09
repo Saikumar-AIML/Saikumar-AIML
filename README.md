@@ -3,7 +3,7 @@
 <p align="center">
   <b>AI/ML Graduate · Web Developer · Python Full Stack Developer with Gen AI</b><br/>
   Building practical AI applications and clean, responsive websites.<br/>
-  📍 Kokapet, Hyderabad, Telangana, India
+  📍 Hyderabad, Guntur, India
 </p>
 
 <p align="center">
@@ -39,7 +39,6 @@ learn new technologies. Seeking an entry-level role to apply technical knowledge
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -107,7 +106,7 @@ learn new technologies. Seeking an entry-level role to apply technical knowledge
 
 Actively looking for **fresher roles in AI/ML, software engineering and technical support**.
 
-📍 Kokapet, Hyderabad, India<br/>
+📍 Guntur, Hyderabad, India<br/>
 📧 <a href="mailto:ksaikumar2486@gmail.com" target="_blank" rel="noopener noreferrer">ksaikumar2486@gmail.com</a><br/>
 🔗 <a href="https://www.linkedin.com/in/kagitala-saikumar-904a34300/" target="_blank" rel="noopener noreferrer">LinkedIn</a><br/>
 🌐 <a href="YOUR_PORTFOLIO_LINK" target="_blank" rel="noopener noreferrer">Portfolio</a>
