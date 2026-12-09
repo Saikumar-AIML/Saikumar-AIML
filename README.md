@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/kagitala-saikumar-904a34300/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-Visit-5b5bf0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://drive.google.com/file/d/1mytVO5AJRs29JF7gCSZYBjzhBPptCJBu/view"><img src="https://img.shields.io/badge/Resume-View-0891B2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
+  <a href="[https://drive.google.com/file/d/1mytVO5AJRs29JF7gCSZYBjzhBPptCJBu/view](https://drive.google.com/file/d/16YExW0WBxwF92niDeIHARp1waGaT9oCW/view)"><img src="https://img.shields.io/badge/Resume-View-0891B2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
   <a href="mailto:ksaikumar2486@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
